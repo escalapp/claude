@@ -1,7 +1,7 @@
 {
   "name": "escalapp",
   "displayName": "Escalapp",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Tu negocio de entrenamiento dentro de Claude: cómo va cada cliente y lo de hoy, bloques y dietas en borrador, revisiones, caja e interesados, con tu método, y lo que tienes en tu Google Drive pasado a Escalapp. Lo que llega a un cliente lo apruebas tú.",
   "author": {
     "name": "Escalapp",

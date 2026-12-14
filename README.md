@@ -49,15 +49,11 @@ Las versiones nuevas te llegan solas.
 2. Entra con el correo y la contraseña de tu panel de Escalapp.
 3. Pulsa **Permitir**.
 
-### 6 · Primer mensaje
+### 6 · Deja tu Claude preparado
 
-En una conversación nueva escribe:
+En una conversación nueva, pega el megaprompt [Preparar mi Claude](megaprompts/00-preparar-mi-claude.md). Claude comprueba que todo está conectado, te presenta a tu mano derecha y su equipo, te pregunta cómo trabajas (un resumen cada mañana, al entrar o solo cuando lo pidas) y te deja tus instrucciones fijas y las notas fijadas de tus clientes. Ya está.
 
-```
-/escalapp:empezar
-```
-
-Claude comprueba que todo está conectado y te deja listo el resumen de cada mañana. Ya está.
+Si tienes prisa, escribe solo `/escalapp:empezar`: comprueba la conexión y te pregunta cómo quieres tu resumen.
 
 ---
 
@@ -79,6 +75,7 @@ Un megaprompt es un texto ya escrito que le explica a Claude qué quieres hacer 
 
 | Quieres… | Megaprompt |
 | :- | :- |
+| Dejar tu Claude listo (una sola vez): tu equipo, tu resumen y tus instrucciones fijas | [Preparar mi Claude](megaprompts/00-preparar-mi-claude.md) |
 | Pasar a Escalapp todo lo que tienes en tu Drive | [Migrar todo mi negocio](megaprompts/01-migrar-todo-mi-negocio.md) |
 | Meterle a un cliente un Sheet, un Word o un Doc | [Meter este fichero a este cliente](megaprompts/02-meter-un-fichero.md) |
 | Saber qué tienes hoy y a quién atender | [Repasar mis clientes de hoy](megaprompts/03-repasar-mis-clientes-de-hoy.md) |

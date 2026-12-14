@@ -1,5 +1,5 @@
 ---
-description: Primeros pasos - comprobar que Escalapp está conectado y dejar listo tu resumen de cada mañana
+description: Primeros pasos - comprobar que Escalapp está conectado y dejar tu resumen a tu manera
 argument-hint: "[hora del resumen, por ejemplo 7:30]"
 ---
 
@@ -18,7 +18,13 @@ Mira si tienes las herramientas del conector de Escalapp (por ejemplo `como_va_c
 
 ## Paso 2 · El resumen de cada mañana
 
-Explícale en dos líneas qué es: cada día, a su hora, Claude le deja preparado qué tiene hoy, a quién vigilar y una reflexión corta. La tarea corre en remoto: se hace aunque tenga el ordenador apagado, siempre que no use una carpeta del ordenador. El dinero, solo los lunes.
+No todos los entrenadores trabajan igual. Pregúntale primero cómo quiere su resumen, con tres opciones:
+
+- **A · Cada mañana a una hora fija.** Sigue abajo.
+- **B · Cuando entra**, porque no tiene hora fija (por ejemplo, tiene otros trabajos). No crees ninguna tarea: dile que, al abrir una conversación y saludar sin pedir nada, le darás primero lo de hoy (`/escalapp:hoy`). Para que pase en cada conversación sin pedirlo, que pegue el megaprompt «Preparar mi Claude» (deja sus instrucciones fijas). Pasa al paso 3.
+- **C · Nada de resúmenes**, solo lo que pida. No crees ninguna tarea y pasa al paso 3.
+
+Si elige A, explícale en dos líneas qué es: cada día, a su hora, Claude le deja preparado qué tiene hoy, a quién vigilar y una reflexión corta. La tarea corre en remoto: se hace aunque tenga el ordenador apagado, siempre que no use una carpeta del ordenador. El dinero, solo los lunes.
 
 Pregúntale si le va bien la hora (por defecto, las 7:30). Después:
 
