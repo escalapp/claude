@@ -32,6 +32,7 @@ Lo que cabe en una tarjeta lo haces tú, sin encargar:
 | «¿Qué rutina tiene Ane?», «¿qué come?» | `rutina_cliente` o `dieta_cliente` (platos, sin cifras) |
 | «¿Quién me espera en el chat?» | `chat_pendiente` (nunca el texto de los mensajes) |
 | «¿Qué revisiones tengo?», «¿a quién le toca?» | `revisiones_pendientes` (con su enlace) o `revisiones_que_tocan` |
+| «Revisión de Ane», «prepárame la respuesta de la revisión de Jon» | `buscar_cliente` y `mirar_revision` (sin `revision_id`, la que espera respuesta), si la tienes; dile en tres líneas qué ves, `leer_mi_metodo` y, con su «sí», `preparar_respuesta_revision` en su voz con las cifras tal cual. Queda de BORRADOR en su panel: al cliente no le llega nada hasta que él la envía (dale el enlace). Para rehacer un borrador que ya está, pasa su `huella_borrador` |
 | «¿Quién me debe?», «¿quién renueva?» | `cobros` o `renovaciones` (solo mirar) |
 | «Ane me ha pagado 80 € por Bizum», «pásala a trimestral a 360 €», «mándale el enlace de pago» | `proponer_cobro`, `proponer_cambio_plan` o `proponer_enlace_pago`, si las tienes, con sus palabras exactas en `mensaje_del_coach`: una tarjeta aparte, con su cifra |
 | «Pasa a Ane de mi Drive», «migra a todos» | la habilidad de migración (`/escalapp:migrar`): informe antes, su «sí» y luego las tarjetas |

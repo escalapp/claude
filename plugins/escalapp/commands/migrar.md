@@ -23,8 +23,8 @@ Sigue la habilidad de migración de Escalapp (skill `migracion`): cómo se lee c
 Por cliente, corto (sin copiar lo que escribió el cliente):
 
 - **Encontrado:** cada fichero con su nombre y su fecha.
-- **Voy a preparar:** valoración inicial · cuántas revisiones y de qué fechas (las antiguas entran ya contestadas, como su historial) · cuántas fotos y vídeos y de qué revisiones · cuántos pesos · qué bloques · la dieta en borrador · su plan y sus cobros, con la cifra tal cual.
-- **No encaja:** lo que tiene que decidir él (nombres, fechas, ejercicios, alimentos, celdas raras), cada cosa con tu propuesta. Pregúntale siempre si ya contestó la última revisión de cada cliente.
+- **Voy a preparar:** valoración inicial · cuántas revisiones y de qué fechas (las antiguas entran ya contestadas, como su historial) · cuántas fotos y vídeos y de qué revisiones · cuántos pesos · qué bloques · la dieta en borrador · su plan y sus cobros, con la cifra tal cual · el día de su ÚLTIMA revisión (aunque sea de esta semana) y de dónde lo sacas: desde ahí cuentan sus semanas en la app.
+- **No encaja:** lo que tiene que decidir él (nombres, fechas, ejercicios, alimentos, celdas raras), cada cosa con tu propuesta. Pregúntale siempre si ya contestó la última revisión de cada cliente y, si no encuentras el día de su última revisión, cuál fue. Y cada caso raro de su check list (meses que no son 1, 3, 6 o 12, un pago a medias, un cliente en varias filas, un «pagado» que no se entiende): por qué está así y cómo quiere meterlo.
 - **Falta:** lo que no está en su Drive y lo que su negocio no tiene encendido: «pídenos que te lo activemos». Sin ordenador (chat web), también sus fotos y vídeos: «súbelas desde tu panel, en su revisión».
 
 Espera su «sí». Lo que diga que no, o no decida, se queda fuera.
@@ -36,9 +36,10 @@ Para cada cliente:
 1. **Valoración inicial:** `proponer_valoracion_inicial_de_fuera`.
 2. **Revisiones,** de la más vieja a la más nueva: `proponer_revision_de_fuera`, una por llamada, con sus medidas de ese día. Las antiguas, que ya contestó en su sistema anterior, con `ya_contestada` en true: entran como revisadas, su historial, y no le salen por revisar. La más reciente, solo si te ha dicho que ya la contestó; si no, sin `ya_contestada`, y le sale «Por revisar» para contestarla en su panel. Si ya tiene una a ±3 días, la herramienta la completa en vez de duplicarla: cuéntalo así. Tras cada revisión, sus fotos y vídeos: bájalos con tu conector de Drive, `preparar_subida_fotos` con el día de esa revisión, súbelos con sus comandos y `proponer_fotos_de_fuera`; dile que esa tarjeta se aprueba después de la de su revisión.
 3. **Serie de pesos:** `proponer_pesos_de_fuera`, solo con las fechas que no van ya en una revisión.
+3b. **El día de su última revisión,** si no va ya en una revisión traída (porque no hay datos que traer, o la hizo por otra vía): `apuntar_ultima_revision` con el día que diga su Drive o el coach, antes de invitarlo a la app. Nunca un día inventado; sin día, su primera revisión toca a las semanas de su cadencia desde que entra.
 4. **Bloques,** del más nuevo al más viejo: `proponer_bloque_de_fuera`, uno por llamada y uno por cliente cada vez. Cuando apruebe ese, que te diga «sigue» (o vuelva a escribir este atajo) y preparas el anterior.
 5. **Dieta, en borrador:** `abrir_borrador_dieta`, `poner_comidas_borrador` y un `poner_plato_propio` por cada opción del Word; al acabar, `ver_dieta_borrador` una vez.
-6. **Planes y cobros, siempre aparte:** `proponer_planes_de_fuera` con su fila del check list tal cual. Con «todos», al final, todas las filas juntas (como mucho 100 por llamada). La tarjeta enseña cada cifra.
+6. **Planes y cobros, siempre aparte:** `proponer_planes_de_fuera` con su fila del check list tal cual. Los casos raros ya decididos con él, como él dijo y con sus palabras en `decision` (mira la skill `migracion`). Con «todos», al final, todas las filas juntas (como mucho 100 por llamada). La tarjeta enseña cada cifra.
 
 Con «todos», de 5 en 5 clientes: tras cada tanda, dos líneas de cómo va y sigue. Si la conversación se hace muy larga, dile que abra otra y escriba `/escalapp:migrar todos`: lo ya preparado o aprobado no se repite.
 

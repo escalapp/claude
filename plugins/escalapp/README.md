@@ -68,6 +68,10 @@ Dile todos los cambios de golpe («en la pierna de Ane: hip thrust a 4×8 con RI
 
 «Invita a la app a Ane, Jon y Leire»: tu mano derecha comprueba quién está listo (con su entreno y su dieta puestos) y te prepara una tarjeta con quién se invita y quién aún no y por qué. Al aprobarla, a cada uno le llega su acceso por correo.
 
+## Contestar revisiones (si tu negocio lo tiene encendido)
+
+«Prepárame la respuesta de la revisión de Ane»: tu mano derecha lee lo que te ha contestado y sus medidas, te dice en tres líneas qué ve y, con tu «sí», te deja el BORRADOR de tu respuesta en su revisión, en tu panel. Lo lees, lo retocas y lo envías tú: al cliente no le llega nada desde Claude.
+
 ## Cambios en su dieta (si tu negocio lo tiene encendido)
 
 Tu mano derecha también puede preparar cambios en la dieta que tiene publicada cada cliente: cambiar una receta por otra o un ajuste rápido de kcal (la cifra la dices tú), siempre como tarjeta en tu panel para que la apruebes. Y, con las vistas vivas, retocar el borrador de su dieta: cambiar un alimento de un plato sin perder sus alternativas, arreglar un plato que no cuadra, dejar una comida igual que otra, su tamaño, qué come en descanso, el candado, el orden, el plato recomendado o la nota de una comida. Las cantidades y las kcal siempre las pone la app, y nada le llega al cliente hasta que tú pulsas «Publicar».
