@@ -89,6 +89,7 @@ Un megaprompt es un texto ya escrito que le explica a Claude qué quieres hacer 
 | Dar acceso a la app a tus clientes | [Invitar a mis clientes a la app](megaprompts/08-invitar-a-mis-clientes.md) |
 | Escribir a uno o a varios clientes | [Escribir a mis clientes](megaprompts/09-escribir-a-mis-clientes.md) |
 | Ver y apuntar el dinero del mes | [Mis cobros](megaprompts/10-mis-cobros.md) |
+| Crear un ejercicio, un alimento, una receta o una rutina tuya | [Crear en mi biblioteca](megaprompts/11-crear-en-mi-biblioteca.md) |
 
 Si tienes el plugin, también tienes atajos: escribe `/` y elige uno de Escalapp (`/escalapp:hoy`, `/escalapp:como-va Ane`, `/escalapp:migrar`, `/escalapp:meter`…).
 

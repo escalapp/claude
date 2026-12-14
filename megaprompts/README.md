@@ -24,6 +24,7 @@ Funcionan en cualquier Claude que tenga conectado Escalapp: la app del ordenador
 8. [Invitar a mis clientes a la app](08-invitar-a-mis-clientes.md): darles acceso, uno a uno o todos.
 9. [Escribir a mis clientes](09-escribir-a-mis-clientes.md): un mensaje para uno o para varios.
 10. [Mis cobros](10-mis-cobros.md): quién debe, quién renueva y apuntar un pago.
+11. [Crear en mi biblioteca](11-crear-en-mi-biblioteca.md): un ejercicio, un alimento, una receta o una rutina tuya.
 
 ## Lo que vale en todos
 

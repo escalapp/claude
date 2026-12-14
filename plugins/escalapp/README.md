@@ -76,6 +76,10 @@ Dile todos los cambios de golpe («en la pierna de Ane: hip thrust a 4×8 con RI
 
 Tu mano derecha también puede preparar cambios en la dieta que tiene publicada cada cliente: cambiar una receta por otra o un ajuste rápido de kcal (la cifra la dices tú), siempre como tarjeta en tu panel para que la apruebes. Y, con las vistas vivas, retocar el borrador de su dieta: cambiar un alimento de un plato sin perder sus alternativas, arreglar un plato que no cuadra, dejar una comida igual que otra, su tamaño, qué come en descanso, el candado, el orden, el plato recomendado o la nota de una comida. Las cantidades y las kcal siempre las pone la app, y nada le llega al cliente hasta que tú pulsas «Publicar».
 
+## Tu biblioteca (si tu negocio lo tiene encendido)
+
+«Créame el ejercicio "press Landmine a una mano"», «añade el yogur de mi marca», «hazme una receta de tortitas con lo que ya tengo», «móntame una rutina de tres días»: tu mano derecha mira antes si ya lo tienes (si existe, no lo duplica) y te lo deja como tarjeta para que lo apruebes. También puede cambiar algo tuyo que ya existe, y la tarjeta te dice a cuántos clientes afecta. Las cifras de un alimento, solo las tuyas o las de la etiqueta. Nunca se borra nada.
+
 ## Su ficha y su cuenta (si tu negocio lo tiene encendido)
 
 Tu mano derecha también puede preparar el alta de un cliente nuevo que ya está en tu panel (a quién se parece y desde qué plan o plantilla montar su entreno), activar a un cliente pendiente, retirarlo (con la despedida ya escrita para que se la mandes tú por WhatsApp) o volver a darle de alta, marcar si compite o su nivel, su fase, pedirle una revisión (a uno o a varios a la vez) y, si tu negocio tiene la salud encendida, pedirle solo las medidas de una revisión o mandarle el test de suplementos. Todo queda como tarjeta en tu panel (Inicio → «Espera tu OK»): nada le llega al cliente hasta que lo apruebas tú. Desde Claude no se crea ninguna cuenta, y el dinero va siempre en su propia tarjeta.
