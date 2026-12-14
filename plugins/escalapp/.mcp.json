@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "escalapp": {
+      "type": "http",
+      "url": "https://escalapp.es/api/mcp"
+    }
+  }
+}

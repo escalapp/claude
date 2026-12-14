@@ -1,0 +1,16 @@
+{
+  "name": "escalapp",
+  "description": "Plugins de Escalapp para Claude: la mano derecha del entrenador, con su equipo y sus atajos.",
+  "owner": {
+    "name": "Escalapp",
+    "url": "https://escalapp.es"
+  },
+  "plugins": [
+    {
+      "name": "escalapp",
+      "source": "./plugins/escalapp",
+      "description": "Tu negocio de entrenamiento dentro de Claude: cómo va cada cliente, bloques y dietas en borrador, revisiones, caja e interesados, con tu método, y lo que tienes en tu Google Drive pasado a Escalapp. Lo que llega a un cliente lo apruebas tú.",
+      "category": "productividad"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "escalapp",
+  "displayName": "Escalapp",
+  "version": "0.4.0",
+  "description": "Tu negocio de entrenamiento dentro de Claude: cómo va cada cliente y lo de hoy, bloques y dietas en borrador, revisiones, caja e interesados, con tu método, y lo que tienes en tu Google Drive pasado a Escalapp. Lo que llega a un cliente lo apruebas tú.",
+  "author": {
+    "name": "Escalapp",
+    "url": "https://escalapp.es"
+  },
+  "homepage": "https://escalapp.es",
+  "license": "LicenseRef-Escalapp",
+  "keywords": [
+    "entrenadores",
+    "entrenamiento",
+    "nutricion",
+    "coaching"
+  ],
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,3 @@
+dist/
+# Los tipos que escribe Claude al cargar el panel (no se suben).
+plugins/escalapp/.claude-plugin/types/
