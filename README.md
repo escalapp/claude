@@ -17,6 +17,8 @@ No hace falta que sepas nada de Claude ni de ordenadores. Esta guía te lleva de
 
 ## Paso a paso (una sola vez)
 
+> **¿Nunca has usado Claude?** Haz solo los pasos 1 y 2, abre una conversación nueva y pega el megaprompt [Empieza aquí](megaprompts/00-preparar-mi-claude.md): Claude te guía en todo lo demás, también en pasar a tus clientes.
+
 ### 1 · Crea tu cuenta de Claude
 
 1. Entra en **claude.ai** y regístrate con tu correo.
@@ -51,7 +53,7 @@ Las versiones nuevas te llegan solas.
 
 ### 6 · Deja tu Claude preparado
 
-En una conversación nueva, pega el megaprompt [Preparar mi Claude](megaprompts/00-preparar-mi-claude.md). Claude comprueba que todo está conectado, te presenta a tu mano derecha y su equipo, te pregunta cómo trabajas (un resumen cada mañana, al entrar o solo cuando lo pidas) y te deja tus instrucciones fijas y las notas fijadas de tus clientes. Ya está.
+En una conversación nueva, pega el megaprompt [Empieza aquí](megaprompts/00-preparar-mi-claude.md). Claude comprueba que todo está conectado, te presenta a tu mano derecha y su equipo, te pregunta cómo trabajas (un resumen cada mañana, al entrar o solo cuando lo pidas) y te deja tus instrucciones fijas y las notas fijadas de tus clientes. Ya está.
 
 Si tienes prisa, escribe solo `/escalapp:empezar`: comprueba la conexión y te pregunta cómo quieres tu resumen.
 
@@ -75,7 +77,7 @@ Un megaprompt es un texto ya escrito que le explica a Claude qué quieres hacer 
 
 | Quieres… | Megaprompt |
 | :- | :- |
-| Dejar tu Claude listo (una sola vez): tu equipo, tu resumen y tus instrucciones fijas | [Preparar mi Claude](megaprompts/00-preparar-mi-claude.md) |
+| Empezar de cero: tu Claude listo y tus clientes pasados, con Claude guiándote en todo | [Empieza aquí](megaprompts/00-preparar-mi-claude.md) |
 | Pasar a Escalapp todo lo que tienes en tu Drive | [Migrar todo mi negocio](megaprompts/01-migrar-todo-mi-negocio.md) |
 | Meterle a un cliente un Sheet, un Word o un Doc | [Meter este fichero a este cliente](megaprompts/02-meter-un-fichero.md) |
 | Saber qué tienes hoy y a quién atender | [Repasar mis clientes de hoy](megaprompts/03-repasar-mis-clientes-de-hoy.md) |

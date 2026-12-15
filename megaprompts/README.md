@@ -14,7 +14,7 @@ Funcionan en cualquier Claude que tenga conectado Escalapp: la app del ordenador
 
 ## La lista
 
-**Empieza por aquí:** [Preparar mi Claude](00-preparar-mi-claude.md): tu mano derecha y su equipo, tus instrucciones fijas, tu resumen a tu manera y las notas fijadas de tus clientes. Una sola vez.
+**Empieza por aquí:** [Empieza aquí: tu Claude listo y tus clientes pasados](00-preparar-mi-claude.md). Si nunca has usado Claude, es el único que necesitas: te guía en todo (conectar, instalar Escalapp, tu equipo, tu manera de trabajar, pasar a tus clientes e invitarles). Los demás son para el día a día.
 
 1. [Migrar todo mi negocio](01-migrar-todo-mi-negocio.md): lo que tienes en Google Drive, pasado a Escalapp.
 2. [Meter este fichero a este cliente](02-meter-un-fichero.md): un Sheet, un Word o un Doc, donde toca.
