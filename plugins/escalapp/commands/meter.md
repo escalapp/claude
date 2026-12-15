@@ -17,7 +17,8 @@ Sigue la habilidad de migración de Escalapp (skill `migracion`): cómo se lee c
 | Una revisión (preguntas y respuestas de un día) o sus medidas | `proponer_revision_de_fuera` (si ya tiene una a ±3 días, la completa) o `proponer_completar_revision` |
 | Fotos o vídeos de una revisión | bájalos con tu conector de Drive, `preparar_subida_fotos`, súbelos con sus comandos y `proponer_fotos_de_fuera` (hace falta Claude con ordenador; sin él, que los suba desde su panel) |
 | Una serie de pesos con sus fechas | `proponer_pesos_de_fuera` |
-| Su cuestionario inicial | `proponer_valoracion_inicial_de_fuera` |
+| Su cuestionario inicial | `proponer_ficha_de_fuera` (a su ficha, lo primero) y `proponer_valoracion_inicial_de_fuera` (su valoración) |
+| Notas o historial de un cliente | `proponer_ficha_de_fuera` con `otros_datos`: a su nota privada, que el cliente nunca ve |
 | Planes y cobros (cliente, precio, meses, inicio, pagado) | `proponer_planes_de_fuera`, aparte y con su cifra |
 
    Si no está claro o lleva varias cosas, dile en una línea qué ves y pregúntale qué quiere meter.

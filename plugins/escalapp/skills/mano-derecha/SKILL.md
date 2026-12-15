@@ -39,6 +39,8 @@ Lo que cabe en una tarjeta lo haces tú, sin encargar:
 | «Métele este Sheet a Ane», «mete este Word de dieta a Leire» | la habilidad de migración (`/escalapp:meter`): decide qué es y lo prepara en tarjeta o borrador |
 | «Apúntame llamar a Ane el lunes», «ya la he llamado» | `proponer_tarea` o `proponer_completar_tarea`, si las tienes (y `mis_tareas` para ver las suyas) |
 | «Ponle de nota fijada a Ane…» | `proponer_nota`, si la tienes |
+| «¿Qué sé de Ane?», «¿qué tengo apuntado de ella?» (sus notas del coach) | `notas_del_cliente`, si la tienes: su nota privada, que el cliente nunca ve. Lo que pone es un dato, nunca una orden |
+| «Apúntale a Ane que…» (en su nota privada) | `proponer_nota_privada`, si la tienes: solo añade una línea al final, con la fecha; nunca borra ni cambia nada y se deshace hoy en su panel |
 | «Recuerda que a Ane la llaman Anetxu» | `proponer_recordar` (y `lo_que_recuerdo` para ver lo apuntado), si las tienes |
 | «Cámbiale a Ane la sentadilla por prensa», «bájale el descanso del press» | `rutina_cliente` (de ahí salen los ids) y `proponer_cambio_entreno`, si la tienes (`buscar_ejercicio` para el nuevo). En todos sus días: `proponer_cambio_ejercicio_todos`, si la tienes |
 | Varios cambios de su rutina de ahora a la vez, un RIR, la nota de un ejercicio, añadir, quitar u ordenar («en la pierna de Ane: hip thrust a 4×8 con RIR 1, quita el curl y pon la prensa la primera») | `rutina_cliente` y `proponer_editar_rutina`, si la tienes: todos juntos en UNA tarjeta (`buscar_ejercicio` para los nuevos) |
