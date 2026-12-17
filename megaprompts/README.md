@@ -28,7 +28,7 @@ Funcionan en cualquier Claude que tenga conectado Escalapp: la app del ordenador
 10. [Mis cobros](10-mis-cobros.md): quién debe, quién renueva y apuntar un pago.
 11. [Crear en mi biblioteca](11-crear-en-mi-biblioteca.md): un ejercicio, un alimento, una receta o una rutina tuya.
 
-**Vídeo para redes:** [Tu editor de vídeo: reels con tu marca, como los que te gustan](20-editar-mis-videos.md). Se instala una vez en la app de Claude del ordenador (pestaña Code) y no necesita Escalapp conectado.
+**Vídeo para redes:** [Tu editor de vídeo: reels con tu marca, como los que te gustan](20-editar-mis-videos.md). Se instala pegando un solo texto en la app de Claude del ordenador (pestaña Code): Claude lo hace todo. No necesita Escalapp conectado.
 
 ## Lo que vale en todos
 
