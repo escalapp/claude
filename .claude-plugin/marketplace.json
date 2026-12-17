@@ -11,6 +11,15 @@
       "source": "./plugins/escalapp",
       "description": "Tu negocio de entrenamiento dentro de Claude: cómo va cada cliente, bloques y dietas en borrador, revisiones, caja e interesados, con tu método, y lo que tienes en tu Google Drive pasado a Escalapp. Lo que llega a un cliente lo apruebas tú.",
       "category": "productividad"
+    },
+    {
+      "name": "editor",
+      "source": {
+        "source": "github",
+        "repo": "escalapp/editor"
+      },
+      "description": "Tu editor de vídeo para redes: pásale un reel que te guste y tus vídeos, y te monta uno con ese formato y tu marca. Gratis de base.",
+      "category": "productividad"
     }
   ]
 }
